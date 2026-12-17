@@ -10,7 +10,7 @@ Smart mix for an engineering portfolio: black field and dotted grid from arnavme
 
 ## Where each effect goes
 
-- Home: dotted background, the line "We measure", flip words, one rotating gear.
+- Home: dotted background, the line "I measure", flip words, one rotating gear. The portfolio is one person. Do not write "we".
 - Projects: 3D tilt cards. The photo is the proof. The tilt is the motion.
 - Case study: sticky reading column beside the gear photo and the measured numbers.
 - Resume: a compact grid of skills, not a second hero.
